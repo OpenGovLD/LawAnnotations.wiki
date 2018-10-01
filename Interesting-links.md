@@ -24,4 +24,9 @@
 
 ## Standards
 * [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/) - W3C Recommendation 23 February 2017
+* [OParl](https://oparl.org) - relevant, but not really a Standard, does not completely conform to Linked Data requirements
 
+## Platforms with documents
+* www.politik-bei-uns.de - Open Source
+* www.meine-stadt-transparent.org - Open Source
+* [Ratsinformationssystem der Stadt Köln](https://ratsinformation.stadt-koeln.de)
