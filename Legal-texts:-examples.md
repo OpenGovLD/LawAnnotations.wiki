@@ -1,0 +1,1 @@
+* https://ratsinformation.stadt-koeln.de/getfile.asp?id=677594&type=do& - lots of references to BauGB and BauNVO
