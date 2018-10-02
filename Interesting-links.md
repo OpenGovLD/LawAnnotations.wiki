@@ -35,3 +35,8 @@ Great software, but not intended for PDF files.
 * www.politik-bei-uns.de - Open Source
 * www.meine-stadt-transparent.org - Open Source
 * [Ratsinformationssystem der Stadt Köln](https://ratsinformation.stadt-koeln.de)
+
+## auto-linkers
+* https://openjur.de - mentions API but empty documentation pages!
+* https://dejure.org/vernetzung.html
+* https://lexetius.com - uses dejure.org only for decisions, not for norms
