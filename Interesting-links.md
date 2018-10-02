@@ -1,6 +1,11 @@
 ## ELI
 * [ELI Open Data](http://data.europa.eu/euodp/en/data/dataset?groups=eli)
 
+## dokieli (https://dokie.li/)
+> is a clientside editor for decentralised article publishing, annotations and social interactions
+
+Great software, but not intended for PDF files.
+
 ## hypothes.is
 * [hypothes.is](https://hypothes.is)
 * [Installation](https://h.readthedocs.io/en/latest/developing/install/) - requires PostgreSQL, Elasticsearch with ICU Analysis plugin, RabbitMQ
